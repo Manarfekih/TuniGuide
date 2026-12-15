@@ -204,12 +204,6 @@ python -m tests.test_generation
 - **Session History:** Maintains the conversation during the current Streamlit session.
 - **Index Management:** Allows rebuilding the knowledge base directly from the interface.
 
-## Limitations
-
-- Answers are limited to the information available in the indexed documents.
-- Multi-document questions requiring the synthesis of information from several unrelated passages may not always be answered successfully.
-- Similarity scores and reranking scores are relevance indicators, not guarantees of factual correctness.
-- The quality of generated answers depends on document extraction, retrieval relevance and LLM generation.
 
 ## License and Sources
 
